@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My house</title>
+    <style>
+      body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        margin: 0;
+        background-color: #f0f8ff;
+      }
+
+      .house {
+        position: relative;
+        width: 300px;
+      }
+
+      .skeleton {
+        width: 200px;
+        height: 150px;
+        background-color: #fff9db;
+        margin: 0 auto;
+        position: relative;
+      }
+
+      .roof {
+        width: 0;
+        height: 0;
+        border-left: 120px solid transparent;
+        border-right: 120px solid transparent;
+        border-bottom: 80px solid #d9480f;
+        margin: 0 auto;
+      }
+
+      .window {
+        width: 50px;
+        height: 50px;
+        background-color: #e3fafc;
+        border-radius: 50%;
+        position: absolute;
+        top: 50px;
+        left: 75px;
+        border: 2px solid #000;
+      }
+
+      .chimney {
+        width: 25px;
+        height: 60px;
+        background-color: #fd7e14;
+        position: absolute;
+        top: 10px;
+        right: 50px;
+        z-index: -1;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="house">
+      <div class="roof"></div>
+      <div class="skeleton">
+        <div class="window"></div>
+      </div>
+      <div class="chimney"></div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
